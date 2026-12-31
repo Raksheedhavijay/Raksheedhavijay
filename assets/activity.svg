@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1209" height="197" viewBox="0 0 1209 197">
+  <rect width="1209" height="197" rx="18" fill="#0D0D0F" stroke="#292929"/>
+  <text x="32" y="44" font-family="Segoe UI,Arial" font-size="20" font-weight="800" fill="#F5F5F5">LEARNING &amp; BUILDING CONSISTENCY</text>
+  <g fill="#EF3434" opacity=".9">
+    <rect x="32" y="74" width="14" height="14" rx="3"/><rect x="52" y="74" width="14" height="14" rx="3" opacity=".35"/><rect x="72" y="74" width="14" height="14" rx="3"/><rect x="92" y="74" width="14" height="14" rx="3" opacity=".55"/><rect x="112" y="74" width="14" height="14" rx="3"/>
+  </g>
+  <g fill="#929292" font-family="Segoe UI,Arial" font-size="16">
+    <text x="32" y="130">Cybersecurity Labs</text><text x="250" y="130">CTF Challenges</text><text x="450" y="130">Malware Research</text><text x="680" y="130">Forensic Analysis</text><text x="900" y="130">Secure Tool Development</text>
+  </g>
+</svg>

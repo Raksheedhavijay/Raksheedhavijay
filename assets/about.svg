@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="435" viewBox="0 0 1200 435">
+  <rect x="1" y="1" width="1198" height="433" rx="18" fill="#0D0D0F" stroke="#292929" stroke-width="2"/>
+  <rect x="32" y="28" width="8" height="30" fill="#EF3434"/>
+  <text x="64" y="52" font-family="Segoe UI,Arial" font-size="30" font-weight="800" fill="#F5F5F5">ABOUT &amp; EXPERIENCE</text>
+  <rect x="32" y="90" width="1136" height="315" rx="14" fill="#17171A"/>
+  <text x="64" y="135" font-family="Segoe UI,Arial" font-size="20" fill="#929292">Cybersecurity student and security researcher from Coimbatore, India.</text>
+  <text x="64" y="175" font-family="Segoe UI,Arial" font-size="20" fill="#F5F5F5">I build practical security tools across digital forensics, malware analysis,</text>
+  <text x="64" y="203" font-family="Segoe UI,Arial" font-size="20" fill="#F5F5F5">log monitoring, network defense and vulnerability assessment.</text>
+  <text x="64" y="254" font-family="Segoe UI,Arial" font-size="18" fill="#EF3434" font-weight="700">NIT CALICUT</text>
+  <text x="64" y="282" font-family="Segoe UI,Arial" font-size="17" fill="#929292">Summer Research Internship • Forensic disk analysis and file recovery</text>
+  <text x="64" y="326" font-family="Segoe UI,Arial" font-size="18" fill="#EF3434" font-weight="700">CGPA 7.665</text>
+  <text x="225" y="326" font-family="Segoe UI,Arial" font-size="18" fill="#F5F5F5">B.E CSE (Cybersecurity)</text>
+  <text x="64" y="370" font-family="Segoe UI,Arial" font-size="18" fill="#EF3434" font-weight="700">2024—2028</text>
+  <text x="225" y="370" font-family="Segoe UI,Arial" font-size="18" fill="#929292">Sri Eshwar College of Engineering</text>
+</svg>

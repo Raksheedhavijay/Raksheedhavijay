@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356" font-family="Segoe UI,Arial,sans-serif">
+  <rect x="1" y="1" width="1198" height="354" rx="18" fill="#0D0D0F" stroke="#292929" stroke-width="2"/>
+  <rect x="32" y="28" width="6" height="22" fill="#EF3434"/>
+  <text x="56" y="46" font-size="24" font-weight="800" fill="#F5F5F5">RAKSHEEDHA'S CYBERSECURITY PROFILE</text>
+  <rect x="32" y="84" width="1136" height="238" rx="14" fill="#17171A"/>
+  <g fill="#F5F5F5" font-weight="700">
+    <text x="90" y="150" font-size="42">360+</text><text x="90" y="180" font-size="16" fill="#929292">LeetCode Problems</text>
+    <text x="360" y="150" font-size="42">1040+</text><text x="360" y="180" font-size="16" fill="#929292">Skillrack Problems</text>
+    <text x="650" y="150" font-size="42">Top 5%</text><text x="650" y="180" font-size="16" fill="#929292">TryHackMe Rank</text>
+    <text x="920" y="150" font-size="42">B1</text><text x="920" y="180" font-size="16" fill="#929292">Linguaskill Score 155</text>
+  </g>
+  <line x1="80" y1="220" x2="1120" y2="220" stroke="#292929"/>
+  <text x="90" y="270" font-size="18" fill="#EF3434" font-weight="700">CORE FOCUS</text>
+  <text x="220" y="270" font-size="18" fill="#F5F5F5">Digital Forensics • Malware Analysis • SOC • Network Security • Security Automation</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="480" viewBox="0 0 600 480">
+  <rect x="1" y="1" width="598" height="478" rx="18" fill="#0D0D0F" stroke="#292929" stroke-width="2"/>
+  <rect x="32" y="28" width="8" height="30" fill="#EF3434"/>
+  <text x="64" y="56" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#F5F5F5">IQRASEC TOOLKIT</text>
+  <rect x="32" y="90" width="536" height="320" rx="14" fill="#17171A"/>
+  <circle cx="300" cy="225" r="92" fill="none" stroke="#EF3434" stroke-width="8"/>
+  <path d="M300 138l75 28v60c0 48-31 89-75 111-44-22-75-63-75-111v-60Z" fill="none" stroke="#EF3434" stroke-width="8"/>
+  <path d="M264 236l24 24 50-58" fill="none" stroke="#F5F5F5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="384" font-family="Segoe UI,Arial" font-size="18" font-weight="700" fill="#EF3434">LINUXSEC AUDIT • IOCX</text>
+  <text x="64" y="438" font-family="Segoe UI,Arial" font-size="17" fill="#929292">Bash • Python • IOC Analysis • Reporting</text>
+</svg>

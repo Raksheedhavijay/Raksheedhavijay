@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="480" viewBox="0 0 600 480">
+  <rect x="1" y="1" width="598" height="478" rx="18" fill="#0D0D0F" stroke="#292929" stroke-width="2"/>
+  <rect x="32" y="28" width="8" height="30" fill="#EF3434"/>
+  <text x="64" y="56" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#F5F5F5">INTERNSHIP JOURNEY</text>
+  <rect x="32" y="90" width="536" height="320" rx="14" fill="#17171A"/>
+  <circle cx="110" cy="155" r="22" fill="#EF3434"/><circle cx="110" cy="245" r="22" fill="#EF3434"/><circle cx="110" cy="335" r="22" fill="#EF3434"/>
+  <path d="M110 177v46M110 267v46" stroke="#929292" stroke-width="4"/>
+  <text x="150" y="150" font-family="Segoe UI,Arial" font-size="20" font-weight="700" fill="#F5F5F5">NIT Calicut • 2026</text>
+  <text x="150" y="175" font-family="Segoe UI,Arial" font-size="16" fill="#929292">Forensic disk analysis</text>
+  <text x="150" y="240" font-family="Segoe UI,Arial" font-size="20" font-weight="700" fill="#F5F5F5">Code Alpha • 2025</text>
+  <text x="150" y="265" font-family="Segoe UI,Arial" font-size="16" fill="#929292">Threat and vulnerability analysis</text>
+  <text x="150" y="330" font-family="Segoe UI,Arial" font-size="20" font-weight="700" fill="#F5F5F5">CyberFort Tech • 2025</text>
+  <text x="150" y="355" font-family="Segoe UI,Arial" font-size="16" fill="#929292">Malware analysis tooling</text>
+</svg>
