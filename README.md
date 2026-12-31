@@ -10,13 +10,6 @@
 
 <p><picture><img src="./assets/tech-stack-marquee.svg" width="100%" alt="Tech stack marquee: C, C++, Python, Java, Bash, SQL, MongoDB, AWS, Wireshark, Burp Suite, Nmap, Splunk, Linux, Git and GitHub"></picture></p>
 
-<h2>🧰 TECH STACK</h2>
-**💻 Languages:** C · C++ · Python · Java · Bash<br>
-**🗄️ Databases & Cloud:** SQL · MongoDB · AWS<br>
-**🛡️ Security Tools:** Wireshark · Burp Suite · Nmap · Splunk<br>
-**🌐 Core Concepts:** Computer Networks · Web Security · SOC Operations · Windows Event Logs<br>
-**⚙️ Workflow:** Linux · Git · GitHub · VS Code
-
 <p>
   <a href="https://github.com/Raksheedhavijay"><img src="./assets/grid/iqrasec.svg" width="50%" align="top" alt="IqraSec Security Automation Toolkit"></a><a href="https://github.com/Raksheedhavijay"><img src="./assets/grid/sentinelguard.svg" width="50%" align="top" alt="SentinelGuard Bash and Python Security Toolkit"></a><br>
   <a href="https://github.com/Raksheedhavijay"><img src="./assets/grid/autopsy.svg" width="50%" align="top" alt="Basic Autopsy digital forensics toolkit"></a><a href="https://github.com/Raksheedhavijay"><img src="./assets/grid/internships.svg" width="50%" align="top" alt="Cybersecurity internship experience"></a>
