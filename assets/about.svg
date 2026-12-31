@@ -6,10 +6,16 @@
   <text x="64" y="135" font-family="Segoe UI,Arial" font-size="19" fill="#929292">Cybersecurity enthusiast • Security analyst • Malware researcher • Digital forensics enthusiast</text>
   <text x="64" y="175" font-family="Segoe UI,Arial" font-size="20" fill="#F5F5F5">I build tools for forensic investigations, malware analysis, log monitoring, network defense</text>
   <text x="64" y="203" font-family="Segoe UI,Arial" font-size="20" fill="#F5F5F5">and security automation.</text>
-  <text x="64" y="254" font-family="Segoe UI,Arial" font-size="18" fill="#EF3434" font-weight="700">NIT CALICUT</text>
-  <text x="64" y="282" font-family="Segoe UI,Arial" font-size="17" fill="#929292">Research Intern • Forensic disk analysis and file recovery</text>
-  <text x="64" y="326" font-family="Segoe UI,Arial" font-size="18" fill="#EF3434" font-weight="700">CODE ALPHA</text>
-  <text x="225" y="326" font-family="Segoe UI,Arial" font-size="18" fill="#F5F5F5">Threat analysis • Vulnerability assessment</text>
-  <text x="64" y="370" font-family="Segoe UI,Arial" font-size="18" fill="#EF3434" font-weight="700">CYBERFORT TECH</text>
-  <text x="225" y="370" font-family="Segoe UI,Arial" font-size="18" fill="#929292">Static and dynamic malware analysis</text>
+  <path d="M64 232h1072M64 286h1072M64 340h1072" stroke="#292929" stroke-width="1"/>
+  <g font-family="Segoe UI,Arial">
+    <text x="64" y="267" font-size="17" fill="#EF3434" font-weight="700">NIT CALICUT</text>
+    <text x="300" y="267" font-size="17" fill="#F5F5F5">Forensic disk analysis and file recovery</text>
+    <text x="1000" y="267" font-size="16" fill="#929292">May–July 2026</text>
+    <text x="64" y="321" font-size="17" fill="#EF3434" font-weight="700">CODE ALPHA</text>
+    <text x="300" y="321" font-size="17" fill="#F5F5F5">Threat analysis and vulnerability assessment</text>
+    <text x="1000" y="321" font-size="16" fill="#929292">December 2025</text>
+    <text x="64" y="375" font-size="17" fill="#EF3434" font-weight="700">CYBERFORT TECH</text>
+    <text x="300" y="375" font-size="17" fill="#F5F5F5">Static and dynamic malware analysis</text>
+    <text x="1000" y="375" font-size="16" fill="#929292">Jun–Sep 2025</text>
+  </g>
 </svg>
