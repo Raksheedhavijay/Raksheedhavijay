@@ -1,13 +1,13 @@
 <p align="center">
   <picture><img src="./assets/banner-v2.svg" width="100%" alt="Raksheedha V K - Cybersecurity Enthusiast"></picture><br>
-  <a href="https://leetcode.com/u/Raksheedha/">🔗 LeetCode</a> ·
-  <a href="https://tryhackme.com/p/Raksheedhavijay">🔗 TryHackMe</a> ·
-  <a href="https://www.skillrack.com/faces/resume.xhtml?id=515167&amp;key=fb785f2688d8710ccd6a39e51e2ffbd3fd61d777">🔗 Skillrack</a>
+  <a href="https://leetcode.com/u/Raksheedha/"><img src="./assets/buttons/leetcode.svg" height="36" alt="LeetCode"></a>
+  <a href="https://tryhackme.com/p/Raksheedhavijay"><img src="./assets/buttons/tryhackme.svg" height="36" alt="TryHackMe"></a>
+  <a href="https://www.skillrack.com/faces/resume.xhtml?id=515167&amp;key=fb785f2688d8710ccd6a39e51e2ffbd3fd61d777"><img src="./assets/buttons/skillrack.svg" height="36" alt="Skillrack"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Raksheedhavijay"><img src="./assets/buttons/github.svg" height="40" alt="GitHub"></a>
-  <a href="mailto:raksheedha.vk2024csecs@sece.ac.in"><img src="./assets/buttons/email.svg" height="40" alt="Email"></a>
+  <a href="mailto:raksheedhavk@gmail.com"><img src="./assets/buttons/email.svg" height="40" alt="Email"></a>
   <a href="https://www.linkedin.com"><img src="./assets/buttons/linkedin.svg" height="40" alt="LinkedIn"></a>
 </p>
 
