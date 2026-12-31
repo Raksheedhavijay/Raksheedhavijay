@@ -1,19 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136">
-  <rect width="1200" height="136" rx="12" fill="#0D0D0F" stroke="#292929"/>
-  <rect x="24" y="30" width="6" height="22" fill="#EF3434"/>
-  <text x="48" y="52" font-family="Segoe UI,Arial" font-size="24" font-weight="800" fill="#F5F5F5">TECHNOLOGY STACK</text>
-  <g font-family="Segoe UI,Arial" font-size="17" font-weight="700" fill="#F5F5F5">
-    <rect x="24" y="78" width="92" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="70" y="101" text-anchor="middle">PYTHON</text>
-    <rect x="126" y="78" width="64" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="158" y="101" text-anchor="middle">C++</text>
-    <rect x="200" y="78" width="72" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="236" y="101" text-anchor="middle">JAVA</text>
-    <rect x="282" y="78" width="82" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="323" y="101" text-anchor="middle">BASH</text>
-    <rect x="374" y="78" width="82" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="415" y="101" text-anchor="middle">SQL</text>
-    <rect x="466" y="78" width="118" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="525" y="101" text-anchor="middle">MONGODB</text>
-    <rect x="594" y="78" width="72" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="630" y="101" text-anchor="middle">AWS</text>
-    <rect x="676" y="78" width="118" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="735" y="101" text-anchor="middle">WIRESHARK</text>
-    <rect x="804" y="78" width="110" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="859" y="101" text-anchor="middle">BURP SUITE</text>
-    <rect x="924" y="78" width="80" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="964" y="101" text-anchor="middle">NMAP</text>
-    <rect x="1014" y="78" width="90" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="1059" y="101" text-anchor="middle">SPLUNK</text>
-    <rect x="1114" y="78" width="86" height="34" rx="17" fill="#17171A" stroke="#292929"/><text x="1157" y="101" text-anchor="middle">LINUX</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
+  <style>
+    .marquee { animation: scroll 30s linear infinite; }
+    @keyframes scroll { to { transform: translateX(-2400px); } }
+    @media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="window"><rect width="1198" height="158" x="1" y="1" rx="18"/></clipPath>
+    <g id="skills" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">
+      <g fill="#17171A" stroke="#383838">
+        <rect x="30" y="92" width="106" height="40" rx="20"/><rect x="146" y="92" width="98" height="40" rx="20"/>
+        <rect x="254" y="92" width="116" height="40" rx="20"/><rect x="380" y="92" width="100" height="40" rx="20"/>
+        <rect x="490" y="92" width="100" height="40" rx="20"/><rect x="600" y="92" width="92" height="40" rx="20"/>
+        <rect x="702" y="92" width="122" height="40" rx="20"/><rect x="834" y="92" width="136" height="40" rx="20"/>
+        <rect x="980" y="92" width="126" height="40" rx="20"/><rect x="1116" y="92" width="116" height="40" rx="20"/>
+        <rect x="1242" y="92" width="126" height="40" rx="20"/><rect x="1378" y="92" width="100" height="40" rx="20"/>
+        <rect x="1488" y="92" width="100" height="40" rx="20"/><rect x="1598" y="92" width="92" height="40" rx="20"/>
+        <rect x="1700" y="92" width="110" height="40" rx="20"/><rect x="1820" y="92" width="108" height="40" rx="20"/>
+        <rect x="1938" y="92" width="96" height="40" rx="20"/><rect x="2044" y="92" width="112" height="40" rx="20"/>
+        <rect x="2166" y="92" width="120" height="40" rx="20"/><rect x="2296" y="92" width="104" height="40" rx="20"/>
+      </g>
+      <g fill="#F5F5F5" text-anchor="middle">
+        <text x="83" y="118">💻 C</text><text x="195" y="118">C++</text><text x="312" y="118">Python</text><text x="430" y="118">Java</text>
+        <text x="540" y="118">Bash</text><text x="646" y="118">SQL</text><text x="763" y="118">MongoDB</text>
+        <text x="902" y="118">☁️ AWS</text><text x="1043" y="118">Wireshark</text><text x="1174" y="118">Burp Suite</text>
+        <text x="1305" y="118">Nmap</text><text x="1428" y="118">Splunk</text><text x="1538" y="118">Linux</text>
+        <text x="1644" y="118">Git</text><text x="1755" y="118">GitHub</text><text x="1874" y="118">VS Code</text>
+        <text x="1986" y="118">🌐 Networks</text><text x="2100" y="118">Web Security</text>
+        <text x="2226" y="118">SOC</text><text x="2348" y="118">Forensics</text>
+      </g>
+    </g>
+  </defs>
+  <g clip-path="url(#window)">
+    <rect x="1" y="1" width="1198" height="158" rx="18" fill="#0D0D0F" stroke="#292929" stroke-width="2"/>
+    <rect x="32" y="28" width="6" height="22" fill="#EF3434"/>
+    <text x="56" y="46" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#F5F5F5">🧰 TECH STACK</text>
+    <g class="marquee"><use href="#skills"/><use href="#skills" x="2400"/></g>
   </g>
 </svg>

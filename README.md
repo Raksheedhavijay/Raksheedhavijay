@@ -8,8 +8,9 @@
 
 <p><picture><img src="./assets/about.svg" width="100%" alt="About Raksheedha V K. Cybersecurity student, security analyst, malware researcher and digital forensics enthusiast."></picture></p>
 
-<h2>🧰 TECH STACK</h2>
+<p><picture><img src="./assets/tech-stack-marquee.svg" width="100%" alt="Tech stack marquee: C, C++, Python, Java, Bash, SQL, MongoDB, AWS, Wireshark, Burp Suite, Nmap, Splunk, Linux, Git and GitHub"></picture></p>
 
+<h2>🧰 TECH STACK</h2>
 **💻 Languages:** C · C++ · Python · Java · Bash<br>
 **🗄️ Databases & Cloud:** SQL · MongoDB · AWS<br>
 **🛡️ Security Tools:** Wireshark · Burp Suite · Nmap · Splunk<br>
@@ -22,4 +23,4 @@
 </p>
 
 <p><picture><img src="./assets/stats.svg" width="100%" alt="Raksheedha's cybersecurity milestones: LeetCode, Skillrack, TryHackMe and Linguaskill"></picture></p>
-<p><img src="./assets/activity.svg" width="100%" alt="Achievements and community involvement: IPL, LeetCode, Lakshaya CTF, DBMS contest and WiCyS"></p>
+<p><img src="./assets/activity.svg" width="100%" alt="Cybersecurity and GitHub activity"></p>

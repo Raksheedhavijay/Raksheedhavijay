@@ -1,12 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1209" height="197" viewBox="0 0 1209 197">
-  <rect width="1209" height="197" rx="18" fill="#0D0D0F" stroke="#292929"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="197" viewBox="0 0 1200 197">
+  <rect x="1" y="1" width="1198" height="195" rx="18" fill="#0D0D0F" stroke="#292929" stroke-width="2"/>
   <rect x="32" y="28" width="6" height="22" fill="#EF3434"/>
-  <text x="56" y="46" font-family="Segoe UI,Arial" font-size="20" font-weight="800" fill="#F5F5F5">ACHIEVEMENTS &amp; COMMUNITY</text>
-  <g font-family="Segoe UI,Arial" font-size="17">
-    <text x="48" y="91" fill="#EF3434">🏆</text><text x="82" y="91" fill="#F5F5F5">IPL Innovative Product League finalist • 2026</text>
-    <text x="48" y="122" fill="#EF3434">🥉</text><text x="82" y="122" fill="#F5F5F5">3rd place, LeetCode contest • 2025</text>
-    <text x="48" y="153" fill="#EF3434">🚩</text><text x="82" y="153" fill="#F5F5F5">Lakshaya CTF finalist • 2025</text>
-    <text x="620" y="91" fill="#EF3434">💡</text><text x="654" y="91" fill="#F5F5F5">DBMS coding contest finalist • 2025</text>
-    <text x="620" y="122" fill="#EF3434">👩‍💻</text><text x="654" y="122" fill="#F5F5F5">Active member, WiCyS SECE Student Chapter</text>
+  <text x="56" y="46" font-family="Segoe UI,Arial" font-size="21" font-weight="800" fill="#F5F5F5">CYBERSECURITY &amp; GITHUB ACTIVITY</text>
+  <text x="56" y="80" font-family="Segoe UI,Arial" font-size="15" fill="#929292">Building, learning and exploring security</text>
+  <g transform="translate(56 105)">
+    <rect x="0" y="0" width="18" height="18" rx="4" fill="#242424"/>
+    <rect x="26" y="0" width="18" height="18" rx="4" fill="#5c1d1d"/>
+    <rect x="52" y="0" width="18" height="18" rx="4" fill="#8b2424"/>
+    <rect x="78" y="0" width="18" height="18" rx="4" fill="#c62e2e"/>
+    <rect x="104" y="0" width="18" height="18" rx="4" fill="#ef3434"/>
+    <text x="148" y="15" font-family="Segoe UI,Arial" font-size="14" fill="#929292">Security projects</text>
+    <text x="328" y="15" font-family="Segoe UI,Arial" font-size="14" fill="#929292">Forensics</text>
+    <text x="448" y="15" font-family="Segoe UI,Arial" font-size="14" fill="#929292">Malware analysis</text>
+    <text x="636" y="15" font-family="Segoe UI,Arial" font-size="14" fill="#929292">CTF learning</text>
+    <text x="788" y="15" font-family="Segoe UI,Arial" font-size="14" fill="#929292">Open-source development</text>
   </g>
 </svg>
